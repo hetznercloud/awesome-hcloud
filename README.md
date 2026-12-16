@@ -121,6 +121,7 @@ work, are complete, nor that they do not cause any harm to your system or your a
 - [janosmiko/hetzner-k3s](https://github.com/janosmiko/hetzner-k3s) — CLI tool to install and manage production grade lightweight Kubernetes (k3s) clusters in 5 minutes in Hetzner. Features: Hetzner CCM and CSI support, HA, Multiple Worker Pools, Autoscaling etc.
 - [kOps](https://github.com/kubernetes/kops) — Kubernetes Operations (kOps) automates Kubernetes cluster installation, upgrades and management
 - [purple](https://github.com/erickochen/purple) — SSH client TUI with built-in Hetzner Cloud sync. Auto-discovers servers, syncs metadata (location, type, image, status), provider tags and stale host detection.
+- [rig](https://github.com/mystack-cloud/rig) — Ephemeral remote development environments on Hetzner Cloud for coding agents and humans. Provisions a VM (with snapshot caching), injects your credentials, clones your repos, then attaches you to a live Claude Code, OpenCode or Cursor CLI session or opens your editor over SSH.
 - [tg-cli](https://github.com/twingate-labs/tg-cli) — CLI to deploy [Twingate](https://www.twingate.com/) with support for Hetzner Cloud servers
 - [vitobotta/hetzner-k3s](https://github.com/vitobotta/hetzner-k3s) — A CLI tool written in Crystal to quickly create and manage Kubernetes clusters in Hetzner Cloud
 - [zfs-hetzner-vm](https://github.com/terem42/zfs-hetzner-vm) — Script to install Debian 10, 11, 12 and Ubuntu 18, 20, 22 LTS with ZFS root on Hetzner VPS.
