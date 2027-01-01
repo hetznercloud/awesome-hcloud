@@ -263,6 +263,7 @@ work, are complete, nor that they do not cause any harm to your system or your a
 - [iTop Datacollector for Hetzner Cloud](https://github.com/itomig-de/itomig-hetzner-collector) — This stand-alone application collects information from Hetzner projects in order to automatically synchronize the farms and virtual machines in iTop. iTop is a web based open source tool for IT service management tasks.
 - [libcluster_hcloud](https://github.com/eightsq/libcluster_hcloud) — This is a Hetzner Cloud clustering strategy for libcluster
 - [scalr](https://github.com/ngine-io/scalr) — Autoscaling for Clouds - Scale Cloud instances based on policy checks in a configurable interval. With Hetzner Cloud and Prometheus support.
+- [vps-benchmark](https://github.com/DanielChernov7/vps-benchmark) - Open-source sysbench and fio benchmark dataset (CSV) comparing 2 vCPU / 4 GB Hetzner Cloud and Linode VPS instances with underlying hardware details.
 
 
 
