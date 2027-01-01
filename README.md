@@ -236,6 +236,7 @@ work, are complete, nor that they do not cause any harm to your system or your a
 
 - [mcp-hetzner](https://github.com/dkruyt/mcp-hetzner) — A Model Context Protocol (MCP) server for interacting with the Hetzner Cloud API. This server allows language models to manage Hetzner Cloud resources through structured functions.
 - [mcp-hetzner-go](https://github.com/MahdadGhasemian/mcp-hetzner-go) — MCP Hetzner Go is a Go-based Model Context Protocol (MCP) server that provides a bridge between AI models and the Hetzner Cloud infrastructure. It enables AI assistants to interact with Hetzner Cloud resources through a standardized protocol, allowing for both read-only and read-write operations across various cloud resources including servers, networks, firewalls, and more.
+- [OpsCrew](https://github.com/opscrew-hub/opscrew) — CLI and MCP server that use OpenTofu to provision Hetzner Cloud servers, harden them and deploy applications with zero downtime.
 
 
 ## Miscellaneous
